@@ -1,0 +1,19 @@
+{
+  "name": "realtime-tracker",
+  "version": "1.0.0",
+  "description": "It is the basic service used in application like zomato, uber and ola.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "author": "Omkar Shelke",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  }
+}
