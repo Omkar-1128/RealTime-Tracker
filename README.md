@@ -9,9 +9,7 @@ Watch people move on a shared map as their browsers report new positions. Each c
 
 **[Live demo][demo]** · [Run locally](#run-locally) · [How it works](#how-it-works) · [Deploy on Render](#deploy-on-render)
 
-<!-- After deployment, set the link below to your full Render HTTPS URL. Both demo links use it. -->
-
-[demo]: #live-demo
+[demo]: https://realtime-tracker-ux9y.onrender.com/
 
 ## Live demo
 
